@@ -4,7 +4,8 @@
   "private": true,
   "author": {
     "name": "kennedy ngosa",
-    "email": "kennedyngosachanda@gmail.com"
+    "email": "kennedyngosachanda@gmail.com",
+    "url": "https://ngosa-page.vercel.app/"
   },
   "scripts": {
     "dev": "next dev",
